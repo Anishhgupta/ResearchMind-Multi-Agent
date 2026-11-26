@@ -2,7 +2,13 @@
 
 A Streamlit research application that coordinates four LangChain stages to **search, read, write, and critically evaluate** research on a topic. Built with **LangChain, LangGraph, Groq (GPT-OSS 20B), Tavily, and Streamlit**.
 
-**Live demo:** `https://researchmind-multi-agent-anish.streamlit.app/`
+## 🚀 Live Demo
+
+Experience **ResearchMind**, an AI-powered multi-agent research system built using LangChain, Groq, Tavily, and Streamlit.
+
+**[🔗 Launch ResearchMind — Live App](https://researchmind-multi-agent-anish.streamlit.app/)**
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://researchmind-multi-agent-anish.streamlit.app/)
 
 <!-- After deployment, optionally replace the line above with:
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://YOUR-APP.streamlit.app/)

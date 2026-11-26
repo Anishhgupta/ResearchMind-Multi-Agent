@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-core
+langchain-groq
+langgraph
+groq
+tavily-python
+requests
+beautifulsoup4
+python-dotenv

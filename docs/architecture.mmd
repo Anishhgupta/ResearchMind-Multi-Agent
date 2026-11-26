@@ -1,0 +1,18 @@
+flowchart TD
+    U[Researcher] --> UI[Streamlit app.py]
+    UI --> P[pipeline.py - run_research]
+    P --> S[Search Agent]
+    S --> T[Tavily web_search]
+    T --> S
+    S --> R[Reader Agent]
+    R --> W[Webpage scrape_url]
+    W --> R
+    R --> WR[Writer Chain]
+    WR --> C[Critic Chain]
+    C --> O[Result dictionary]
+    O --> UI
+    UI --> D[Markdown report download]
+    S -. LLM request .-> G[Groq GPT-OSS 20B]
+    R -. LLM request .-> G
+    WR -. LLM request .-> G
+    C -. LLM request .-> G
